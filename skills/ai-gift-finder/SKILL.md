@@ -1,14 +1,7 @@
 ---
 name: ai-gift-finder
-description: "Recommend thoughtful, personalized gifts by recipient profile, occasion, budget, and local availability. Gợi ý quà tặng tinh tế cá nhân hóa theo người nhận, dịp lễ, ngân sách và lời chúc đi kèm."
-metadata:
-  title: "AI Gift Finder"
-  group: "Global Bilingual"
-  target_users: "Shoppers, Friends, Corporates / Người mua quà, Doanh nghiệp"
-  menu_categories:
-    - "Lifestyle"
-    - "E-commerce"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Gift Finder: Recommend thoughtful, personalized gifts by recipient profile, occasion, budget, and local availability. Gợi ý quà tặng tinh tế cá nhân hóa theo người nhận, dịp lễ, ngân sách và lời chúc đi kèm.
 ---
 
 # AI Gift Finder
