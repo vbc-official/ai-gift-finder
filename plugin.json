@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-gift-finder",
   "homepage": "https://github.com/vbc-official",
-  "description": "Recommend thoughtful, personalized gifts by recipient profile, occasion, budget, and local availability. Gợi ý quà tặng tinh tế cá nhân hóa theo người nhận, dịp lễ, ngân sách và lời chúc đi kèm. Target: Shoppers, Friends, Corporates / Người mua quà, Doanh nghiệp.",
+  "description": "Recommend thoughtful, personalized gifts by recipient profile, occasion, budget, and local | Gợi ý quà tặng tinh tế cá nhân hóa theo người nhận, dịp lễ, ngân sách và lời chúc đi kèm",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Find personalized gift ideas for a partner, parent, friend, colleague, boss, or corporate client",

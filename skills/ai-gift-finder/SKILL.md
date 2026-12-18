@@ -1,7 +1,7 @@
 ---
 name: ai-gift-finder
 description: >-
-  Use when applying AI Gift Finder: Recommend thoughtful, personalized gifts by recipient profile, occasion, budget, and local availability. Gợi ý quà tặng tinh tế cá nhân hóa theo người nhận, dịp lễ, ngân sách và lời chúc đi kèm.
+  Use when you need to recommend thoughtful, personalized gifts by recipient profile, occasion, budget, and local availability | Kích hoạt khi cần gợi ý quà tặng tinh tế cá nhân hóa theo người nhận, dịp lễ, ngân sách và lời chúc đi kèm.
 ---
 
 # AI Gift Finder
